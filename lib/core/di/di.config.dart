@@ -28,6 +28,8 @@ import '../../domain/use_case/auth/register_use_case.dart' as _i1020;
 import '../../features/ui/auth/register/cubit/register_view_model.dart'
     as _i873;
 import '../../features/ui/auth/sign_in/cubit/sign_in_view_model.dart' as _i1054;
+import '../../features/ui/pages/home/cubit/home_screen_view_model.dart'
+    as _i603;
 
 extension GetItInjectableX on _i174.GetIt {
   // initializes the registration of main-scope dependencies inside of GetIt
@@ -37,6 +39,7 @@ extension GetItInjectableX on _i174.GetIt {
   }) {
     final gh = _i526.GetItHelper(this, environment, environmentFilter);
     final getItModule = _$GetItModule();
+    gh.factory<_i603.HomeScreenViewModel>(() => _i603.HomeScreenViewModel());
     gh.singleton<_i361.BaseOptions>(() => getItModule.baseOption);
     gh.singleton<_i528.PrettyDioLogger>(() => getItModule.prettyDioLogger);
     gh.singleton<_i394.ApiServices>(() => getItModule.apiServices);

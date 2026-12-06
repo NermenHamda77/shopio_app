@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import 'app_colors.dart';
@@ -7,40 +8,40 @@ import 'app_colors.dart';
 class AppStyles {
   static final TextStyle semi24White = GoogleFonts.poppins(
     fontWeight: FontWeight.w600,
-    fontSize: 20,
+    fontSize: 20.sp,
     color: AppColors.whiteColor,
   );
 
   static final TextStyle light16White = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w300,
-    fontSize: 16,
+    fontSize: 16.sp,
     color: AppColors.whiteColor,
   );
   static final TextStyle medium18White = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w500,
-    fontSize: 18,
+    fontSize: 18.sp,
     color: AppColors.whiteColor,
   );
   static final TextStyle light16HintColor = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w300,
-    fontSize: 16,
+    fontSize: 16.sp,
     color: AppColors.hintTextColor,
   );
 
   static final TextStyle regular18White = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w400,
-    fontSize: 18,
+    fontSize: 18.sp,
     color: AppColors.whiteColor,
   );
 
   static final TextStyle semi20PrimaryOpacity = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w600,
-    fontSize: 20,
+    fontSize: 20.sp,
     color: AppColors.primaryColor,
   );
 
@@ -49,7 +50,7 @@ class AppStyles {
   static final TextStyle light14PrimaryDarkLight = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w300,
-    fontSize: 16,
+    fontSize: 16.sp,
     color: AppColors.primaryDarkLightColor,
   );
 
@@ -57,7 +58,7 @@ class AppStyles {
   static final TextStyle medium18PrimaryDark = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w500,
-    fontSize: 18,
+    fontSize: 18.sp,
     color: AppColors.primaryDarkColor,
   );
 
@@ -65,7 +66,7 @@ class AppStyles {
   static final TextStyle regular14PrimaryDark = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w400,
-    fontSize: 14,
+    fontSize: 14.sp,
     color: AppColors.primaryDarkColor,
   );
 
@@ -73,7 +74,7 @@ class AppStyles {
   static final TextStyle regular12PrimaryDark = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w400,
-    fontSize: 12,
+    fontSize: 12.sp,
     color: AppColors.primaryDarkColor,
   );
 }
