@@ -77,6 +77,13 @@ class AppStyles {
     fontSize: 12.sp,
     color: AppColors.primaryDarkColor,
   );
+  // discount price
+  static final TextStyle regular11Discount = GoogleFonts.poppins(
+
+    fontWeight: FontWeight.w400,
+    fontSize: 11.sp,
+    color: AppColors.discountTextColor,
+  );
 }
 
 /*
