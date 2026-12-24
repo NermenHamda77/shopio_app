@@ -5,11 +5,13 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:shopio_app/core/utils/app_assets.dart';
 import 'package:shopio_app/core/utils/app_colors.dart';
 import 'package:shopio_app/core/utils/app_styles.dart';
+import 'package:shopio_app/domain/entities/product/product.dart';
 
 import '../../widgets/main_loading_widget.dart';
 
 class ProductItemWidget extends StatelessWidget {
-  const ProductItemWidget({super.key});
+  final Product product;
+  const ProductItemWidget({super.key, required this.product});
 
   @override
   Widget build(BuildContext context) {
@@ -28,10 +30,10 @@ class ProductItemWidget extends StatelessWidget {
                     topEnd: Radius.circular(16.r),
                 ),
                 child: CachedNetworkImage(
-                  height: 128.h,
+                  height: 135.h,
                   width: double.infinity,
-                  fit: BoxFit.cover,
-                  imageUrl: 'https://picsum.photos/400/300' /*?? ""*/,
+                  fit: BoxFit.fill,
+                  imageUrl: product.imageCover ?? "" ,         /*'https://picsum.photos/400/300'*/
                   placeholder: (context, url) => MainLoadingWidget(),
                   errorWidget: (context, url, error) =>
                       Icon(Icons.error,
@@ -70,7 +72,7 @@ class ProductItemWidget extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 AutoSizeText(
-                  "Nike Air Jordon",
+                  product.title ?? "",
                   style: AppStyles.regular14PrimaryDark,
                   overflow: TextOverflow.ellipsis,
                   maxLines: 1,
@@ -81,13 +83,13 @@ class ProductItemWidget extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     AutoSizeText(
-                      "EGP 1,200",
+                      "EGP ${product.price ?? ""}",
                       maxLines: 1,
                       style: AppStyles.regular14PrimaryDark,
                       overflow: TextOverflow.ellipsis,
                     ),
                     AutoSizeText(
-                      "EGP 2000",
+                      "EGP ${product.price!*2}",
                       maxLines: 1,
                       style: AppStyles.regular11Discount.copyWith(
                         decoration: TextDecoration.lineThrough,
@@ -100,7 +102,7 @@ class ProductItemWidget extends StatelessWidget {
                 Row(
                   children: [
                     AutoSizeText(
-                      "Review (4.8)",
+                      "Review (${product.ratingsAverage})",
                       style: AppStyles.regular12PrimaryDark,
                       maxLines: 1,
                     ),

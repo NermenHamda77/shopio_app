@@ -60,7 +60,8 @@ class _HomeTabState extends State<HomeTab> {
                      viewModel.getAllCategories();
                    },
                    title: "Try Again",
-                 );               }else if(state is CategorySuccessState){
+                 );
+               }else if(state is CategorySuccessState){
                  return _buildCategoryOrBrandsSec(dataList: state.categoryList ?? []);
                }else{
                  return MainLoadingWidget();
