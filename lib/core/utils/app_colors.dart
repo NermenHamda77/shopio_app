@@ -10,6 +10,7 @@ class AppColors{
   static const Color primaryDarkLightColor = Color(0x9906004F);
   static const Color searchHintColor = Color(0x9906004F);
   static const Color discountTextColor = Color(0x99004182);
+  static const Color strokeTextColor = Color(0x4D004182);
   static const Color orangeColor = Color(0xffF4B400);
   static const Color yellowColor = Color(0xffFDD835);
   static const Color lightYellowColor = Color(0xffFFFF8D);
