@@ -89,10 +89,11 @@ class ProductItemWidget extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                     ),
                     AutoSizeText(
-                      "EGP ${product.price!*2}",
+                      "EGP ${product.price!*1.5}",
                       maxLines: 1,
                       style: AppStyles.regular11Discount.copyWith(
                         decoration: TextDecoration.lineThrough,
+                        decorationColor: AppColors.discountTextColor
                       ),
                       overflow: TextOverflow.ellipsis,
                     ),
@@ -109,8 +110,8 @@ class ProductItemWidget extends StatelessWidget {
                     SizedBox(width: 5.w,),
                     Image.asset(
                       AppAssets.starFullIcon,
-                      width: 24.w,
-                      height: 24.h,
+                      width: 30.w,
+                      height: 30.h,
                     ),
                     Spacer(),
                     InkWell(
