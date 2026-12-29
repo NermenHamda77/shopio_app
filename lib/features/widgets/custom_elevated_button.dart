@@ -6,12 +6,14 @@ class CustomElevatedButton extends StatelessWidget {
   Widget title;
   VoidCallback onPressed;
   EdgeInsetsGeometry? padding;
+  double? radius;
   CustomElevatedButton({
     super.key,
     required this.title,
     required this.onPressed,
     required this.backgroundColor,
-    this.padding
+    this.padding,
+    this.radius
   });
 
   @override
@@ -21,7 +23,7 @@ class CustomElevatedButton extends StatelessWidget {
     return ElevatedButton(
       style: ElevatedButton.styleFrom(
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(radius ?? 16),
         ),
         padding: padding ?? EdgeInsets.symmetric(vertical: height * 0.015 ,
             horizontal: width*0.02),

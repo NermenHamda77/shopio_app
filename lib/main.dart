@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:shopio_app/core/utils/app_routes.dart';
+import 'package:shopio_app/features/ui/pages/product_details/product_details_screen.dart';
 import 'features/ui/pages/home/home_screen.dart';
 import 'core/di/di.dart';
 import 'core/utils/my_bloc_observer.dart';
@@ -31,6 +32,7 @@ class MyApp extends StatelessWidget {
             AppRoutes.signInRoute: (context) => LoginScreen(),
             AppRoutes.registerRoute: (context) => RegisterScreen(),
             AppRoutes.homeRoute: (context) => HomeScreen(),
+            AppRoutes.productDetailsRoute: (context) => ProductDetailsScreen(),
           },
           initialRoute: AppRoutes.homeRoute,
         );

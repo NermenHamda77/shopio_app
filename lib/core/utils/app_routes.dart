@@ -4,4 +4,5 @@ class AppRoutes {
   static String cartRoute = "cart";
   static String signInRoute = "sign_in";
   static String registerRoute = "register";
+  static String productDetailsRoute = "product_details";
 }

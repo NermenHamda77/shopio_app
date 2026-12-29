@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:shopio_app/core/di/di.dart';
+import 'package:shopio_app/core/utils/app_routes.dart';
 import 'package:shopio_app/features/ui/pages/home/tabs/products_tab/cubit/product_tab_states.dart';
 import 'package:shopio_app/features/ui/pages/home/tabs/products_tab/cubit/product_tab_view_model.dart';
 import 'package:shopio_app/features/ui/widgets/product_item_widget.dart';
@@ -54,11 +55,16 @@ class _ProductsTabState extends State<ProductsTab> {
                           mainAxisExtent: 237.h,
                         ),
                         itemBuilder: (context, index) {
-                          return ProductItemWidget(product: state.productsList![index],);
+                          return InkWell(
+                            onTap: (){
+                              Navigator.of(context).pushNamed(AppRoutes.productDetailsRoute,
+                              arguments: state.productsList![index]);
+                            },
+                              child: ProductItemWidget(product: state.productsList![index],));
                         },
                         itemCount: state.productsList!.length,
                       ),
-                    )
+                    ),
 
                   ],
                 ),

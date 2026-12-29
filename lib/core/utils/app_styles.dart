@@ -24,6 +24,12 @@ class AppStyles {
     fontSize: 18.sp,
     color: AppColors.whiteColor,
   );
+  static final TextStyle medium14PrimaryDark = GoogleFonts.poppins(
+
+    fontWeight: FontWeight.w500,
+    fontSize: 14.sp,
+    color: AppColors.primaryDarkColor,
+  );
   static final TextStyle light16HintColor = GoogleFonts.poppins(
 
     fontWeight: FontWeight.w300,
@@ -83,6 +89,22 @@ class AppStyles {
     fontWeight: FontWeight.w400,
     fontSize: 11.sp,
     color: AppColors.discountTextColor,
+  );
+
+  // appbar title
+  static final TextStyle medium20PrimaryDark = GoogleFonts.poppins(
+
+    fontWeight: FontWeight.w500,
+    fontSize: 20.sp,
+    color: AppColors.primaryDarkColor,
+  );
+
+  // product description body
+  static final TextStyle regular14BlueLight = GoogleFonts.poppins(
+
+    fontWeight: FontWeight.w400,
+    fontSize: 14.sp,
+    color: AppColors.blueLightColor,
   );
 }
 
